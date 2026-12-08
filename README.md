@@ -19,7 +19,7 @@
 > **Keywords:** EMA (electromagnetic articulography) · Maeda model ·
 > virtual coils · coil space · CTW (Canonical Time Warping) ·
 > articulatory synthesis · vocal tract · linear projection ·
-> timit-to-maeda · VLAM · Interspeech 2026
+> timit-to-maeda · VLAM
 
 **The Maeda model speaks, the patch places the coils** (forward
 simulation — 10 s, 16 fps; regenerate with `py demo.py --model 12`):
