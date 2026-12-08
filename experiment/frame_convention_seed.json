@@ -1,0 +1,221 @@
+{
+  "date": "2026-10-01",
+  "convention": "mirror+rot0",
+  "quarter_turns": 0,
+  "mirror_x": true,
+  "matrix": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "rationale": "Analytic: the Maeda coil frame (+x anterior, origin upper incisor) and the documented Kasper frame (+x posterior, origin anterior palate, docstring of ema_kasper/estimate.py) share the +y superior axis, so the passage is a mirror on x only; verified empirically by the full-corpus sweep and the Procrustes cross-check below.",
+  "channels": [
+    "x_T1",
+    "y_T1",
+    "x_T2",
+    "y_T2",
+    "x_T3",
+    "y_T3",
+    "x_T4",
+    "y_T4",
+    "x_UL",
+    "y_UL",
+    "x_LL",
+    "y_LL",
+    "x_JAW",
+    "y_JAW"
+  ],
+  "channel_map_model_to_kasper": {
+    "T1": "TT",
+    "T2": "TM",
+    "T3": "TB",
+    "T4": "TD",
+    "UL": "UL",
+    "LL": "LL",
+    "JAW": "JAW"
+  },
+  "layout": "interleaved x/y per coil, arrays (T, 14) @ 100 Hz, units cm; model side named T1..T4/UL/LL/JAW, Kasper side TT/TM/TB/TD/UL/LL/JAW",
+  "no_linear_projection": true,
+  "sweep": {
+    "date": "2026-10-01",
+    "metric": "mean Pearson r over 63 condition-A pairs x 14 channels (per-channel z-score, CTW on 14 channels)",
+    "n_pairs": 63,
+    "scores": {
+      "rot0": 0.127956,
+      "rot90": 0.351329,
+      "rot180": 0.168829,
+      "rot270": 0.27596,
+      "mirror+rot0": 0.483412,
+      "mirror+rot90": 0.148803,
+      "mirror+rot180": 0.333573,
+      "mirror+rot270": 0.139081
+    },
+    "best": {
+      "name": "mirror+rot0",
+      "score": 0.483412
+    },
+    "second_best": {
+      "name": "rot90",
+      "score": 0.351329
+    },
+    "margin": 0.132083,
+    "default_convention": "mirror+rot0",
+    "default_convention_agrees": true,
+    "per_channel_mean_default": [
+      0.729137,
+      0.76359,
+      0.531704,
+      0.514307,
+      -0.001541,
+      0.697275,
+      0.283122,
+      0.597913,
+      0.849529,
+      0.047133,
+      0.844231,
+      0.339993,
+      -0.003265,
+      0.574641
+    ],
+    "duration_s": 35.0
+  },
+  "procrustes_cross_check": {
+    "date": "2026-10-01",
+    "checks": [
+      {
+        "rotation": [
+          [
+            -0.977713,
+            0.209947
+          ],
+          [
+            -0.209947,
+            -0.977713
+          ]
+        ],
+        "translation": [
+          0.77075,
+          -0.674958
+        ],
+        "registration_line": "rotation=[[-0.9777127464488297, 0.20994710150770507], [-0.20994710150770507, -0.9777127464488297]] translation=[0.7707501054108243, -0.6749575220815485]",
+        "stdout_tail": "registration: rotation=[[-0.978, 0.21], [-0.21, -0.978]] translation=[0.77, -0.67] | residual mean 0.137 cm",
+        "duration_s": 127.1,
+        "mode": "api-fallback",
+        "angle_deg": -167.9,
+        "nearest_proper_rotation": "rot180",
+        "frobenius_distance": 0.299,
+        "consistent_with_mirror_x": true,
+        "note": "Procrustes enforces det=+1, so the improper x-mirror appears as its nearest proper rotation (180 deg); coherence = angle ~180 deg and x -> -x",
+        "phrase": "2010"
+      },
+      {
+        "rotation": [
+          [
+            -0.976614,
+            0.215002
+          ],
+          [
+            -0.215002,
+            -0.976614
+          ]
+        ],
+        "translation": [
+          0.757532,
+          -0.675055
+        ],
+        "registration_line": "rotation=[[-0.9766135055897947, 0.2150024667291344], [-0.21500246672913442, -0.9766135055897943]] translation=[0.7575322332678072, -0.6750548913994365]",
+        "stdout_tail": "registration: rotation=[[-0.977, 0.215], [-0.215, -0.977]] translation=[0.76, -0.68] | residual mean 0.150 cm",
+        "duration_s": 126.0,
+        "mode": "api-fallback",
+        "angle_deg": -167.6,
+        "nearest_proper_rotation": "rot180",
+        "frobenius_distance": 0.306,
+        "consistent_with_mirror_x": true,
+        "note": "Procrustes enforces det=+1, so the improper x-mirror appears as its nearest proper rotation (180 deg); coherence = angle ~180 deg and x -> -x",
+        "phrase": "5013"
+      },
+      {
+        "rotation": [
+          [
+            -0.97924,
+            0.202703
+          ],
+          [
+            -0.202703,
+            -0.97924
+          ]
+        ],
+        "translation": [
+          0.719152,
+          -0.660484
+        ],
+        "registration_line": "rotation=[[-0.9792402552387769, 0.20270304023347888], [-0.20270304023347888, -0.9792402552387768]] translation=[0.719152318366338, -0.6604835697317455]",
+        "stdout_tail": "registration: rotation=[[-0.979, 0.203], [-0.203, -0.979]] translation=[0.72, -0.66] | residual mean 0.190 cm",
+        "duration_s": 131.5,
+        "mode": "api-fallback",
+        "angle_deg": -168.3,
+        "nearest_proper_rotation": "rot180",
+        "frobenius_distance": 0.288,
+        "consistent_with_mirror_x": true,
+        "note": "Procrustes enforces det=+1, so the improper x-mirror appears as its nearest proper rotation (180 deg); coherence = angle ~180 deg and x -> -x",
+        "phrase": "10016"
+      }
+    ],
+    "all_coherent_with_mirror_x": true
+  },
+  "validation_phrase_2010": {
+    "phrase": "2010",
+    "condition_a_model": "P010",
+    "condition_b_model": "P015",
+    "corr_A": {
+      "x_T1": 0.775427,
+      "y_T1": 0.836521,
+      "x_T2": 0.640512,
+      "y_T2": 0.634165,
+      "x_T3": 0.112008,
+      "y_T3": 0.731048,
+      "x_T4": 0.394424,
+      "y_T4": 0.617713,
+      "x_UL": 0.881275,
+      "y_UL": 0.029883,
+      "x_LL": 0.896909,
+      "y_LL": 0.554323,
+      "x_JAW": 0.003485,
+      "y_JAW": 0.763744
+    },
+    "corr_B": {
+      "x_T1": 0.570568,
+      "y_T1": 0.737442,
+      "x_T2": 0.648091,
+      "y_T2": 0.580664,
+      "x_T3": 0.329487,
+      "y_T3": 0.720739,
+      "x_T4": 0.456657,
+      "y_T4": 0.611013,
+      "x_UL": 0.323086,
+      "y_UL": 0.029883,
+      "x_LL": 0.33312,
+      "y_LL": 0.288499,
+      "x_JAW": 0.003485,
+      "y_JAW": 0.500912
+    },
+    "corr_A_mean": 0.562246,
+    "corr_B_mean": 0.438117,
+    "A_minus_B": 0.124128,
+    "channels_A_greater_than_B": 9,
+    "reference": {
+      "corr_A_mean": 0.562,
+      "corr_B_mean": 0.438,
+      "A_minus_B": 0.124,
+      "channels_A_greater_than_B": 9
+    },
+    "max_abs_deviation_from_reference": 0.000246,
+    "reproduced_within_tolerance": true,
+    "duration_s": 6.92
+  }
+}

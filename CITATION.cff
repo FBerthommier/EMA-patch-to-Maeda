@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: EMA-patch-to-Maeda — Maeda-to-EMA coil patch and patch-condition reproduction of the EMA-to-Maeda experiment
+message: >-
+  If you use this software, please cite both this repository and the
+  companion article (arXiv:2609.31508, DOI 10.5281/zenodo.22961484).
+type: software
+authors:
+  - family-names: Berthommier
+    given-names: Frédéric
+    affiliation: Univ. Grenoble Alpes, CNRS, Grenoble INP, GIPSA-lab
+orcid: https://orcid.org/0000-0002-9694-893X
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: >-
+  https://github.com/FBerthommier/EMA-patch-to-Maeda
+keywords:
+  - EMA
+  - Maeda model
+  - articulatory synthesis
+  - CTW
+  - coil space
+  - vocal tract
