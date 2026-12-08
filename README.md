@@ -21,6 +21,13 @@
 > articulatory synthesis · vocal tract · linear projection ·
 > timit-to-maeda · VLAM · Interspeech 2026
 
+**The Maeda model speaks, the patch places the coils** (forward
+simulation — 10 s, 16 fps; regenerate with `py demo.py --model 12`):
+
+![Forward patch simulation of model P012 — the Maeda model speaks and
+the patch places the 7 virtual coils on the
+contour](docs/demo/simulation_P012.gif)
+
 ## 1. What this repository is
 
 This repository is a **complementary experiment** to the published
@@ -84,14 +91,13 @@ numerical artifacts, correctly non-significant).
 
 ## Showcase: forward patch simulation (GIF)
 
-![Forward patch simulation of model P012](docs/demo/simulation_P012.gif)
-
-*The Maeda model speaks its own phonetic sequence (`P012.npy`, one of
-the article's seven reference models): the mid-sagittal VLAM synthesis
-is rendered frame by frame and the **7 virtual coils of the patch**
-(tongue tip T1, blade T2, dorsum T3, back T4, upper/lower lips, jaw)
-are placed on the contour — the validated forward direction of the
-patch. 10 s @ 16 fps, 1.3 MB. Regenerate with
+The animation at the top of this page shows the forward patch
+simulation: *the Maeda model speaks its own phonetic sequence
+(`P012.npy`, one of the article's seven reference models): the
+mid-sagittal VLAM synthesis is rendered frame by frame and the **7
+virtual coils of the patch** (tongue tip T1, blade T2, dorsum T3, back
+T4, upper/lower lips, jaw) are placed on the contour — the validated
+forward direction of the patch. 10 s @ 16 fps, 1.3 MB. Regenerate with
 `py demo.py --model 12` (≈ 40 s); a 50 fps MP4 is written as a bonus
 when ffmpeg (or `imageio-ffmpeg`) is available. A second example —
 model P010, the project's reference model — is
